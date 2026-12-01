@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="1400" height="900" fill="#ffffff"/>
+<text x="700.0" y="44" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="bold" font-style="normal" fill="#1f2933" text-anchor="middle">Data flow: from a user action in a web application to an analytics dashboard</text>
+<text x="700.0" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" font-style="normal" fill="#52606d" text-anchor="middle">Example: a customer pays a merchant in a payments app (Paytm-style UPI payment)</text>
+<rect x="30" y="100" width="1340" height="200" rx="16" fill="#eaf2fb" stroke="#8fb0d6" stroke-width="1.5"/>
+<text x="52" y="130" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" font-style="normal" fill="#1d4e89" text-anchor="start">CLIENT  (what the user sees)</text>
+<rect x="30" y="330" width="1340" height="200" rx="16" fill="#eaf6ee" stroke="#8cc5a0" stroke-width="1.5"/>
+<text x="52" y="360" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" font-style="normal" fill="#1b6b3a" text-anchor="start">SERVER  (application layer)</text>
+<rect x="30" y="560" width="1340" height="200" rx="16" fill="#fff4e3" stroke="#e2b872" stroke-width="1.5"/>
+<text x="52" y="590" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" font-style="normal" fill="#8a5a00" text-anchor="start">DATA AND ANALYTICS  (where analysts work)</text>
+<rect x="60" y="155" width="340" height="120" rx="14" fill="#ffffff" stroke="#8fb0d6" stroke-width="2.5"/>
+<text x="78" y="188" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" font-style="normal" fill="#1d4e89" text-anchor="start">1. User action</text>
+<text x="78" y="217" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" font-style="normal" fill="#1f2933" text-anchor="start">Customer taps Pay Rs 500</text>
+<text x="78" y="238" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" font-style="normal" fill="#1f2933" text-anchor="start">to a merchant</text>
+<text x="78" y="263" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" font-style="italic" fill="#52606d" text-anchor="start">Event: payment_initiated</text>
+<rect x="520" y="155" width="340" height="120" rx="14" fill="#ffffff" stroke="#8fb0d6" stroke-width="2.5"/>
+<text x="538" y="188" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" font-style="normal" fill="#1d4e89" text-anchor="start">2. Frontend</text>
+<text x="538" y="217" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" font-style="normal" fill="#1f2933" text-anchor="start">Mobile app or web page:</text>
+<text x="538" y="238" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" font-style="normal" fill="#1f2933" text-anchor="start">validates input, sends request</text>
+<text x="538" y="263" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" font-style="italic" fill="#52606d" text-anchor="start">Client-side code (UI)</text>
+<rect x="520" y="385" width="340" height="120" rx="14" fill="#ffffff" stroke="#8cc5a0" stroke-width="2.5"/>
+<text x="538" y="418" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" font-style="normal" fill="#1b6b3a" text-anchor="start">3. Backend API</text>
+<text x="538" y="447" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" font-style="normal" fill="#1f2933" text-anchor="start">Checks the login token, applies</text>
+<text x="538" y="468" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" font-style="normal" fill="#1f2933" text-anchor="start">business rules, calls payment systems</text>
+<text x="538" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" font-style="italic" fill="#52606d" text-anchor="start">REST  |  HTTPS  |  JSON</text>
+<rect x="980" y="385" width="340" height="120" rx="14" fill="#ffffff" stroke="#8cc5a0" stroke-width="2.5"/>
+<text x="998" y="418" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" font-style="normal" fill="#1b6b3a" text-anchor="start">4. Database (OLTP)</text>
+<text x="998" y="447" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" font-style="normal" fill="#1f2933" text-anchor="start">Saves the payment in tables:</text>
+<text x="998" y="468" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" font-style="normal" fill="#1f2933" text-anchor="start">users, merchants, transactions</text>
+<text x="998" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" font-style="italic" fill="#52606d" text-anchor="start">Fast writes  |  SQL</text>
+<rect x="980" y="615" width="340" height="120" rx="14" fill="#ffffff" stroke="#e2b872" stroke-width="2.5"/>
+<text x="998" y="648" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" font-style="normal" fill="#8a5a00" text-anchor="start">5. Logs and pipeline (ETL)</text>
+<text x="998" y="677" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" font-style="normal" fill="#1f2933" text-anchor="start">Collects events and logs; cleans,</text>
+<text x="998" y="698" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" font-style="normal" fill="#1f2933" text-anchor="start">transforms and loads them (ETL)</text>
+<text x="998" y="723" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" font-style="italic" fill="#52606d" text-anchor="start">Batch or near real time</text>
+<rect x="520" y="615" width="340" height="120" rx="14" fill="#ffffff" stroke="#e2b872" stroke-width="2.5"/>
+<text x="538" y="648" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" font-style="normal" fill="#8a5a00" text-anchor="start">6. Data warehouse</text>
+<text x="538" y="677" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" font-style="normal" fill="#1f2933" text-anchor="start">Analysis-ready tables: daily</text>
+<text x="538" y="698" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" font-style="normal" fill="#1f2933" text-anchor="start">revenue, fraud flags, user cohorts</text>
+<text x="538" y="723" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" font-style="italic" fill="#52606d" text-anchor="start">OLAP  |  SQL</text>
+<rect x="60" y="615" width="340" height="120" rx="14" fill="#ffffff" stroke="#e2b872" stroke-width="2.5"/>
+<text x="78" y="648" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" font-style="normal" fill="#8a5a00" text-anchor="start">7. Analytics dashboard</text>
+<text x="78" y="677" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" font-style="normal" fill="#1f2933" text-anchor="start">KPIs and charts for analysts</text>
+<text x="78" y="698" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" font-style="normal" fill="#1f2933" text-anchor="start">and business teams</text>
+<text x="78" y="723" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" font-style="italic" fill="#52606d" text-anchor="start">Power BI  |  Tableau  |  Sheets</text>
+<line x1="400" y1="205" x2="516" y2="205" stroke="#475569" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="620" y1="275" x2="620" y2="381" stroke="#475569" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="860" y1="445" x2="976" y2="445" stroke="#475569" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="1150" y1="505" x2="1150" y2="611" stroke="#475569" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="976" y1="675" x2="864" y2="675" stroke="#475569" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="516" y1="675" x2="404" y2="675" stroke="#475569" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="780" y1="381" x2="780" y2="279" stroke="#475569" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#ah)"/>
+<line x1="516" y1="252" x2="404" y2="252" stroke="#475569" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#ah)"/>
+<rect x="417.5" y="179" width="81.0" height="23" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="458" y="195" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" font-style="normal" fill="#334155" text-anchor="middle">taps Pay</text>
+<rect x="380.7" y="322" width="194.6" height="23" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="478" y="338" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" font-style="normal" fill="#334155" text-anchor="middle">HTTPS POST /pay (JSON)</text>
+<rect x="869.4" y="419" width="97.2" height="23" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="918" y="435" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" font-style="normal" fill="#334155" text-anchor="middle">INSERT row</text>
+<rect x="1089.2" y="549" width="121.6" height="23" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="1150" y="565" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" font-style="normal" fill="#334155" text-anchor="middle">events + logs</text>
+<rect x="895.8" y="649" width="48.5" height="23" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="920" y="665" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" font-style="normal" fill="#334155" text-anchor="middle">load</text>
+<rect x="431.7" y="649" width="56.6" height="23" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="460" y="665" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" font-style="normal" fill="#334155" text-anchor="middle">query</text>
+<rect x="819.2" y="322" width="121.6" height="23" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="880" y="338" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" font-style="normal" fill="#334155" text-anchor="middle">JSON response</text>
+<rect x="413.5" y="259" width="89.1" height="23" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="458" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" font-style="normal" fill="#334155" text-anchor="middle">on screen</text>
+<rect x="30" y="790" width="1340" height="80" rx="16" fill="#f3f0ff" stroke="#b6a8e6" stroke-width="1.5"/>
+<text x="52" y="820" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" font-style="normal" fill="#4b3a8f" text-anchor="start">ACROSS EVERY STEP</text>
+<rect x="52" y="832" width="260" height="28" rx="14" fill="#ffffff" stroke="#b6a8e6"/>
+<text x="182.20000000000002" y="851" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" font-style="normal" fill="#4b3a8f" text-anchor="middle">Authentication (token / OTP)</text>
+<rect x="328.40000000000003" y="832" width="86" height="28" rx="14" fill="#ffffff" stroke="#b6a8e6"/>
+<text x="371.45000000000005" y="851" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" font-style="normal" fill="#4b3a8f" text-anchor="middle">Logging</text>
+<rect x="430.50000000000006" y="832" width="244" height="28" rx="14" fill="#ffffff" stroke="#b6a8e6"/>
+<text x="552.4000000000001" y="851" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" font-style="normal" fill="#4b3a8f" text-anchor="middle">Error handling and retries</text>
+<rect x="690.3000000000001" y="832" width="360" height="28" rx="14" fill="#ffffff" stroke="#b6a8e6"/>
+<text x="870.3000000000001" y="851" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" font-style="normal" fill="#4b3a8f" text-anchor="middle">SDLC: plan, build, test, deploy, monitor</text>
+</svg>
