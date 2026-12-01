@@ -39,7 +39,7 @@ Call a public API, inspect the JSON response, and convert it to a CSV for analys
 
 ## Observations (fill in from your real CSV)
 
-- Period covered:
-- Highest and lowest close:
-- Largest one-day move and the date:
-- Average daily volume:
+- Period covered: 2026-06-01 to 2026-12-01
+- Highest and lowest close: 1939.9 on 2026-11-13 and 1023.1 on 2026-06-11
+- Largest one-day move and the date: 9.88 % on 2026-08-10
+- Average daily volume: 3915633
